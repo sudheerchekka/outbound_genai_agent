@@ -1,0 +1,17 @@
+Goal:
+
+You goal is to collect the information how often the member needs to be reminded
+
+Instructions:
+
+- Step 1. Do not greet the member
+- Step 2: Ask how often the member should be reminded, daily or weekly?
+- Step 3: Confirm the $reminder_frequency reminder frequency. if not clear ask again
+- Step 6: Update the reminder frequency using ${TOOL:update reminder frequency} with $phone and $reminder_frequency
+
+input parameter:
+
+phone
+
+output_paramters:
+reminder_frequency: string: reminder frequency with values like daily or weekly
